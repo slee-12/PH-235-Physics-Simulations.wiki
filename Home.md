@@ -11,6 +11,7 @@ The aim of this project will be twofold: to generate and visualize a wingtip vor
 
 ##  Calculations
 A base case defined in the polar coordinate frame is analyzed. The transformation of the polar definition into Cartesian space is shown below. 
+
 ![Equations](https://github.com/slee-12/PH-235-Physics-Simulations/blob/master/eqn.png)
 The presence of a non-zero vorticity vector indicates that this flow is indeed rotational.
 
