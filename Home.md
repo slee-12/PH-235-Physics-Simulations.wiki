@@ -10,7 +10,9 @@ Fluid mechanics, from a general standpoint, can be solved using a set of partial
 The aim of this project will be twofold: to generate and visualize a wingtip vortex definition based on flow conditions and then use other methods to analyze the generated vortex. The vortex will assume that the vortices have already combined into a single coherent vortex. The first portion of this project will allow the user to define any flow condition and the output will be a visualization of that vortex over space and time. The second portion of the project will allow for further analysis of the vortex including its direction and the velocity field associated with the vortex itself. 
 
 ##  Calculations
-
+A base case defined in the polar coordinate frame is analyzed. The transformation of the polar definition into Cartesian space is shown below. 
+![Equations](https://github.com/slee-12/PH-235-Physics-Simulations/blob/master/eqn.png)
+The presence of a non-zero vorticity vector indicates that this flow is indeed rotational.
 
 ## Visualization
 ![Vortex Points](https://github.com/slee-12/PH-235-Physics-Simulations/blob/master/vortex.gif)
